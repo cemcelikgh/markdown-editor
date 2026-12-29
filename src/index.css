@@ -12,14 +12,21 @@
   box-sizing: border-box;
 }
 
+html {
+  height: 100%;
+}
+
 body {
+  min-height: 100%;
   background-color: var(--blue);
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   line-height: 1.5rem;
+  overflow-x: hidden;
 }
 
 #root {
   max-width: 830px;
-  margin: 10px auto;
-  padding: 10px;
+  min-width: 300px;
+  margin: 0 auto;
+  padding: 20px 10px;
 }
