@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/markdown-editor/static/css/main.71ebe846.css",
-    "main.js": "/markdown-editor/static/js/main.a8d24d78.js",
+    "main.css": "/markdown-editor/static/css/main.a2683fe5.css",
+    "main.js": "/markdown-editor/static/js/main.bf63ff1c.js",
     "index.html": "/markdown-editor/index.html",
-    "main.71ebe846.css.map": "/markdown-editor/static/css/main.71ebe846.css.map",
-    "main.a8d24d78.js.map": "/markdown-editor/static/js/main.a8d24d78.js.map"
+    "main.a2683fe5.css.map": "/markdown-editor/static/css/main.a2683fe5.css.map",
+    "main.bf63ff1c.js.map": "/markdown-editor/static/js/main.bf63ff1c.js.map"
   },
   "entrypoints": [
-    "static/css/main.71ebe846.css",
-    "static/js/main.a8d24d78.js"
+    "static/css/main.a2683fe5.css",
+    "static/js/main.bf63ff1c.js"
   ]
 }
