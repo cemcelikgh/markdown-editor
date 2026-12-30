@@ -2,7 +2,7 @@ react
 <br>react-dom
 <br>react-scripts
 <br>Jul 2024
-<br><https://17.reactjs.org/docs/create-a-new-react-app.html>
+<br><https://create-react-app.dev/docs/getting-started/>
 
 marked
 <br>Jul 2024
@@ -27,3 +27,7 @@ fcc_secondary.svg
 freeCodeCamp Glyph icon
 <br>Aug 2024
 <br><https://design-style-guide.freecodecamp.org/>
+
+gh-pages
+<br>Dec 206
+<br><https://github.com/tschaub/gh-pages>
